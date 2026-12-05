@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://world-music-atlas.vercel.app/sitemap.xml
+Sitemap: https://world-music-atlas-psi.vercel.app/sitemap.xml
